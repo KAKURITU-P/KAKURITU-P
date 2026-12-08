@@ -7,9 +7,15 @@
 
 良ければついったーもみてね　
 
+
 ### 起きてるほうー＞[@KAKURITU_P](https://x.com/KAKURITU_P) 
 
 ### 寝てるほうーー＞[@kakuritupzzz](https://x.com/kakuritupZzz)
+
+
+## ブログもどき（日記・進捗・雑談）
+[GitHub Discussions](https://github.com/KAKURITU-P/KAKURITU-P/discussions) にて気まぐれに更新中！
+
 
 <details>
 <summary>
