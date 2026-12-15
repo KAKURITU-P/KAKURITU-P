@@ -13,7 +13,7 @@
 
 遠隔操作環境と公開Input拡張規格を中心としたプロジェクト群。
 
-[W2IN Family 総合ポータル（制作中）](https://github.com/KAKURITU-P/W2IN-Family)
+[W2IN Family 公式サイト](https://kakuritu-p.github.io/W2IN-Family/)
 
 ### RDP Clients
 
